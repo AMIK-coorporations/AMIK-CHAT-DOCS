@@ -27,8 +27,8 @@ export function Sidebar({ isOpen, onClose }: SidebarProps) {
             )}>
                 <div className="flex items-center justify-between p-4 border-b border-border h-16">
                     <div className="flex items-center gap-2">
-                        <img src="/logo.png" alt="AMIK Chat" className="w-8 h-8 rounded object-contain" />
-                        <span className="font-bold text-lg text-primary-text">دستاویزات</span>
+                        <img src="/favicon-large.png" alt="AMIK Chat" className="w-8 h-8 rounded object-contain" />
+                        <span className="font-bold text-lg text-primary-text font-urdu">دستاویزات</span>
                     </div>
                     <button onClick={onClose} className="md:hidden text-secondary-text hover:text-primary-text">
                         <X size={24} />
