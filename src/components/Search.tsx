@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Search as SearchIcon, X, FileText, ChevronRight } from 'lucide-react';
+import { Search as SearchIcon, FileText, ChevronRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import Fuse from 'fuse.js';
