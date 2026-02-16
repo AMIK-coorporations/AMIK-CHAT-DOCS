@@ -2,11 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: 'Noto Nastaliq Urdu';
-  src: url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap');
-}
-
 :root {
   --background: #020617;
   --foreground: #F8FAFC;

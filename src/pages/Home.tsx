@@ -11,12 +11,12 @@ export function Home() {
     ];
 
     const popularTopics = [
-        { name: 'پیغام کیسے بھیجیں؟', href: '/messaging/send-message' },
-        { name: 'کال کیسے کریں؟', href: '/calls/voice-call' },
-        { name: 'رابطے کیسے شامل کریں؟', href: '/contacts/add-contact' },
-        { name: 'کیو آر کوڈ کیسے استعمال کریں؟', href: '/qr-code/scan' },
-        { name: 'فائلیں کیسے شیئر کریں؟', href: '/media/files' },
-        { name: 'پروفائل کیسے بنائیں؟', href: '/getting-started/profile' },
+        { name: 'پیغام کیسے بھیجیں؟', href: '/messaging' }, // was /messaging/send-message
+        { name: 'کال کیسے کریں؟', href: '/calls' }, // was /calls/voice-call
+        { name: 'رابطے کیسے شامل کریں؟', href: '/contacts' }, // was /contacts/add-contact
+        { name: 'کیو آر کوڈ کیسے استعمال کریں؟', href: '/qr-code' }, // was /qr-code/scan
+        { name: 'فائلیں کیسے شیئر کریں؟', href: '/media' }, // was /media/files
+        { name: 'پروفائل کیسے بنائیں؟', href: '/getting-started' }, // was /getting-started/profile
     ];
 
     return (
