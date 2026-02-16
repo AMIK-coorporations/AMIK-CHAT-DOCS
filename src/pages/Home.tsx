@@ -28,8 +28,8 @@ export function Home() {
         >
             {/* Welcome Section */}
             <section className="text-center py-8">
-                <h1 className="text-4xl font-bold mb-4 bg-gradient-to-r from-primary to-blue-500 bg-clip-text text-transparent">
-                    اے ایم آئی کے چیٹ میں خوش آمدید
+                <h1 className="text-4xl font-bold mb-4 bg-gradient-to-r from-primary to-blue-500 bg-clip-text text-transparent leading-[1.8] py-2">
+                    اے ایم آئی کے چیٹ کے دستاویزات 
                 </h1>
                 <p className="text-xl text-secondary-text max-w-2xl mx-auto">
                     یہاں آپ کو اے ایم آئی کے چیٹ استعمال کرنے کے لیے تمام ضروری معلومات اور گائیڈز ملیں گی۔
