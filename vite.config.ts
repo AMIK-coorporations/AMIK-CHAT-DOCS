@@ -7,6 +7,7 @@ import { createRequire } from 'module'
 
 const require = createRequire(import.meta.url)
 const prerender = require('vite-plugin-prerender')
+const JSDOMRenderer = require('@prerenderer/renderer-jsdom')
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -70,11 +71,9 @@ export default defineConfig({
         '/privacy-policy',
         '/terms-of-services'
       ],
-      rendererOptions: {
-        maxConcurrentRoutes: 1,
+      renderer: new JSDOMRenderer({
         renderAfterTime: 5000,
-        args: ['--no-sandbox', '--disable-setuid-sandbox'],
-      },
+      }),
     })
   ],
 })
