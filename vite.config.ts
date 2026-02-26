@@ -1,6 +1,15 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import path from 'path'
+import { fileURLToPath } from 'url'
+import { createRequire } from 'module'
+
+const require = createRequire(import.meta.url)
+const prerender = require('vite-plugin-prerender')
+
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -38,6 +47,29 @@ export default defineConfig({
           }
         ]
       }
+    }),
+    prerender({
+      staticDir: path.join(__dirname, 'dist'),
+      routes: [
+        '/',
+        '/videos',
+        '/getting-started',
+        '/messaging',
+        '/media',
+        '/calls',
+        '/contacts',
+        '/qr-code',
+        '/mini-programs',
+        '/location',
+        '/settings',
+        '/profile',
+        '/security',
+        '/faq',
+        '/troubleshooting',
+        '/contact',
+        '/privacy-policy',
+        '/terms-of-services'
+      ],
     })
   ],
 })
