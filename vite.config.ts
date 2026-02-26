@@ -70,6 +70,11 @@ export default defineConfig({
         '/privacy-policy',
         '/terms-of-services'
       ],
+      rendererOptions: {
+        maxConcurrentRoutes: 1,
+        renderAfterTime: 5000,
+        args: ['--no-sandbox', '--disable-setuid-sandbox'],
+      },
     })
   ],
 })
