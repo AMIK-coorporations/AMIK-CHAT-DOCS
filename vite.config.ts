@@ -69,7 +69,8 @@ export default defineConfig({
         '/troubleshooting',
         '/contact',
         '/privacy-policy',
-        '/terms-of-services'
+        '/terms-of-services',
+        '/sitemap'
       ],
       renderer: new JSDOMRenderer({
         renderAfterTime: 5000,

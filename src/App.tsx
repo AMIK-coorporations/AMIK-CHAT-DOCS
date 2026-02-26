@@ -19,6 +19,7 @@ import { Contact } from './pages/Contact';
 import { PagePlaceholder } from './pages/PagePlaceholder';
 import { PrivacyPolicy } from './pages/PrivacyPolicy';
 import { TermsOfServices } from './pages/TermsOfServices';
+import { Sitemap } from './pages/Sitemap';
 
 function App() {
   return (
@@ -43,6 +44,7 @@ function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-of-services" element={<TermsOfServices />} />
+          <Route path="/sitemap" element={<Sitemap />} />
           <Route path="*" element={<PagePlaceholder />} />
         </Routes>
       </Layout>
